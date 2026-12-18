@@ -2,6 +2,8 @@
 
 Scripts and raw results for measuring how much small LLMs lose accuracy on long Japanese inputs, run locally with Ollama. Documents are synthetic Japanese meeting minutes; the benchmark varies input length, answer position and task type.
 
+The results are written up (in Japanese) at [小さいLLMは長い入力にどのくらい弱い？](https://cyfr.dev/blog/small-llm-long-context-accuracy).
+
 ## What it measures
 
 | Axis | Values |

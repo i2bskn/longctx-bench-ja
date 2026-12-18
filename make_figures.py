@@ -103,8 +103,8 @@ def line_chart(acc, title, filename, merge=None, dashed=()):
 
 
 para, n1 = accuracy("results/results.jsonl", "paraphrase")
-line_chart(para, "言い換え検索の正答率（各60問）", "figure-1.svg")
+line_chart(para, "言い換えた質問の正答率（各60問）", "figure-1.svg")
 
 think, n2 = accuracy("results/results_think.jsonl", "multihop")
-line_chart(think, "組み合わせる問題の正答率（thinking あり・各15問）", "figure-2.svg",
+line_chart(think, "組み合わせる質問の正答率（thinkingあり・各15問）", "figure-2.svg",
            merge={"27b": ["35b-a3b"]}, dashed=("35b-a3b",))

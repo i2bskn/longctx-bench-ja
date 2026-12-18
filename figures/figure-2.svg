@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440">
 <rect width="600" height="440" fill="#fffefb"/>
-<text x="20" y="34" font-size="20" font-weight="700" fill="#202521">組み合わせる問題の正答率（thinking あり・各15問）</text>
+<text x="20" y="34" font-size="20" font-weight="700" fill="#202521">組み合わせる質問の正答率（thinkingあり・各15問）</text>
 <line x1="64" y1="370.0" x2="440" y2="370.0" stroke="#b9b2a1" stroke-width="1" />
 <text x="54" y="376.0" font-size="17" text-anchor="end" fill="#575c52">0%</text>
 <line x1="64" y1="293.5" x2="440" y2="293.5" stroke="#b9b2a1" stroke-width="1" stroke-dasharray="2 4"/>
