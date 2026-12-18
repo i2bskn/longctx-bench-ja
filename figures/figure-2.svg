@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440">
+<rect width="600" height="440" fill="#fffefb"/>
+<text x="20" y="34" font-size="20" font-weight="700" fill="#202521">組み合わせる問題の正答率（thinking あり・各15問）</text>
+<line x1="64" y1="370.0" x2="440" y2="370.0" stroke="#b9b2a1" stroke-width="1" />
+<text x="54" y="376.0" font-size="17" text-anchor="end" fill="#575c52">0%</text>
+<line x1="64" y1="293.5" x2="440" y2="293.5" stroke="#b9b2a1" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="54" y="299.5" font-size="17" text-anchor="end" fill="#575c52">25%</text>
+<line x1="64" y1="217.0" x2="440" y2="217.0" stroke="#b9b2a1" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="54" y="223.0" font-size="17" text-anchor="end" fill="#575c52">50%</text>
+<line x1="64" y1="140.5" x2="440" y2="140.5" stroke="#b9b2a1" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="54" y="146.5" font-size="17" text-anchor="end" fill="#575c52">75%</text>
+<line x1="64" y1="64.0" x2="440" y2="64.0" stroke="#b9b2a1" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="54" y="70.0" font-size="17" text-anchor="end" fill="#575c52">100%</text>
+<text x="64.0" y="398" font-size="17" text-anchor="middle" fill="#575c52">2K</text>
+<text x="252.0" y="398" font-size="17" text-anchor="middle" fill="#575c52">8K</text>
+<text x="440.0" y="398" font-size="17" text-anchor="middle" fill="#575c52">30K</text>
+<text x="252.0" y="428" font-size="17" text-anchor="middle" fill="#575c52">入力の長さ（トークン）</text>
+<polyline points="64.0,288.4 252.0,349.6 440.0,349.6" fill="none" stroke="#84b9f3" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="64.0" cy="288.4" r="5" fill="#84b9f3" stroke="#fffefb" stroke-width="2"/>
+<circle cx="252.0" cy="349.6" r="5" fill="#84b9f3" stroke="#fffefb" stroke-width="2"/>
+<circle cx="440.0" cy="349.6" r="5" fill="#84b9f3" stroke="#fffefb" stroke-width="2"/>
+<polyline points="64.0,64.0 252.0,104.8 440.0,206.8" fill="none" stroke="#338ced" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="64.0" cy="64.0" r="5" fill="#338ced" stroke="#fffefb" stroke-width="2"/>
+<circle cx="252.0" cy="104.8" r="5" fill="#338ced" stroke="#fffefb" stroke-width="2"/>
+<circle cx="440.0" cy="206.8" r="5" fill="#338ced" stroke="#fffefb" stroke-width="2"/>
+<polyline points="64.0,64.0 252.0,84.4 440.0,166.0" fill="none" stroke="#1b64be" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="64.0" cy="64.0" r="5" fill="#1b64be" stroke="#fffefb" stroke-width="2"/>
+<circle cx="252.0" cy="84.4" r="5" fill="#1b64be" stroke="#fffefb" stroke-width="2"/>
+<circle cx="440.0" cy="166.0" r="5" fill="#1b64be" stroke="#fffefb" stroke-width="2"/>
+<polyline points="64.0,64.0 252.0,64.0 440.0,64.0" fill="none" stroke="#0e3d7e" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="64.0" cy="64.0" r="5" fill="#0e3d7e" stroke="#fffefb" stroke-width="2"/>
+<circle cx="252.0" cy="64.0" r="5" fill="#0e3d7e" stroke="#fffefb" stroke-width="2"/>
+<circle cx="440.0" cy="64.0" r="5" fill="#0e3d7e" stroke="#fffefb" stroke-width="2"/>
+<polyline points="64.0,64.0 252.0,64.0 440.0,64.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="64.0" cy="64.0" r="5" fill="#f47230" stroke="#fffefb" stroke-width="2"/>
+<circle cx="252.0" cy="64.0" r="5" fill="#f47230" stroke="#fffefb" stroke-width="2"/>
+<circle cx="440.0" cy="64.0" r="5" fill="#f47230" stroke="#fffefb" stroke-width="2"/>
+<rect x="454.0" y="58.0" width="8" height="12" rx="2" fill="#0e3d7e"/><rect x="464.0" y="58.0" width="8" height="12" rx="2" fill="#f47230"/>
+<text x="478.0" y="70.0" font-size="17" fill="#202521">27B・35B-A3B<tspan x="478.0" dy="22" fill="#575c52">100%</tspan></text>
+<rect x="454.0" y="160.0" width="8" height="12" rx="2" fill="#1b64be"/>
+<text x="468.0" y="172.0" font-size="17" fill="#202521">9B <tspan fill="#575c52">67%</tspan></text>
+<rect x="454.0" y="200.8" width="8" height="12" rx="2" fill="#338ced"/>
+<text x="468.0" y="212.8" font-size="17" fill="#202521">4B <tspan fill="#575c52">53%</tspan></text>
+<rect x="454.0" y="343.6" width="8" height="12" rx="2" fill="#84b9f3"/>
+<text x="468.0" y="355.6" font-size="17" fill="#202521">2B <tspan fill="#575c52">7%</tspan></text>
+</svg>
